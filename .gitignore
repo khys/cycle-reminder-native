@@ -1,0 +1,19 @@
+# 署名鍵 (絶対にコミットしない)
+debug.keystore
+*.keystore
+
+# ローカル設定 (SDK の絶対パスなど、環境依存)
+local.properties
+
+# ビルド成果物
+*.apk
+*.apk.idsig
+build-manual/
+app/build/
+build/
+.gradle/
+tests/build/
+
+# プレビュー・候補画像
+icon-*.png
+preview-*.png

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: moon phases (crescent, half, full) + stars,
+     standing for the repeating cycle. Content sits inside the circular
+     mask with margin (moons span x 24..84 of the 108 canvas). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M28.6,33 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M77.6,31 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M66.6,73 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M34.6,74 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 z" />
+    <!-- crescent moon: white disc cut by a background-coloured disc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 z" />
+    <path
+        android:fillColor="#16215C"
+        android:pathData="M29.9,51.5 a8.6,8.6 0 1,0 17.2,0 a8.6,8.6 0 1,0 -17.2,0 z" />
+    <!-- half moon: filled left half + outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 A10,10 0 0,0 54,64 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M44,54 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 z" />
+    <!-- full moon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,54 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 z" />
+</vector>

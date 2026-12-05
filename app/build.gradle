@@ -1,0 +1,12 @@
+plugins { id "com.android.application" }
+android {
+    namespace "jp.muse.cyclereminder"
+    compileSdk 34
+    defaultConfig {
+        applicationId "jp.muse.cyclereminder"
+        minSdk 24
+        targetSdk 34
+        versionCode 5
+        versionName "1.4"
+    }
+}
