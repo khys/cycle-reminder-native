@@ -69,7 +69,7 @@ Android SDK build-tools だけでビルドするスクリプトを用意して�
 （デフォルトは `$HOME/workspace/android-toolchain`）。
 
 ```bash
-./build-manual.sh
+bash build-manual.sh
 # aapt2 compile -> aapt2 link -> javac -> d8 -> zipalign -> apksigner sign
 # 成果物: CycleReminder-debug.apk
 ```
@@ -100,7 +100,7 @@ adb install -r CycleReminder-debug.apk
 Android SDK は不要で、JDK だけあれば実行できます。
 
 ```bash
-./tests/run-tests.sh   # 35件
+bash tests/run-tests.sh   # 35件
 ```
 
 遅れて完了した場合、さかのぼり完了、誤完了の取り消しで元の目標日に
