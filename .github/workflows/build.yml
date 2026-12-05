@@ -15,7 +15,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Run logic tests
-        run: ./tests/run-tests.sh
+        run: bash tests/run-tests.sh
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
